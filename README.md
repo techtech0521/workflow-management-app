@@ -74,7 +74,7 @@ workflow-management-app/
     Ruby on Rails API
 
   frontend/
-    React + TypeScript + Vite
+    .keep
 
   docs/
     requirements.md
@@ -86,7 +86,11 @@ workflow-management-app/
     codex-tasks.md
 
   README.md
+  .gitignore
 ```
+
+Task 2時点では、`backend/` にRails APIアプリを作成済みです。
+`frontend/` には今後 React + TypeScript + Vite アプリを作成します。
 
 ---
 
@@ -220,14 +224,16 @@ workflow-management-app/
 
 ## 12.1 backend
 
+PostgreSQLを起動したうえで、以下を実行します。
+
 ```bash
 cd backend
 bundle install
 bin/rails db:create
-bin/rails db:migrate
-bin/rails db:seed
 bin/rails server
 ```
+
+DBテーブル作成後は、必要に応じて `bin/rails db:migrate` と `bin/rails db:seed` も実行します。
 
 Rails APIは、開発環境では以下で起動する想定です。
 

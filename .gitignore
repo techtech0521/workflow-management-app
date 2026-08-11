@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+log/
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+tmp/
+vendor/bundle/
+
+# Rails generated files
+backend/config/master.key
+backend/tmp/
+backend/log/
+backend/storage/
+backend/public/assets/
+
+# Test and coverage outputs
+coverage/
+.nyc_output/
